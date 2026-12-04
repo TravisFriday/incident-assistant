@@ -1,0 +1,9 @@
+{
+  "_note": "Ground truth for each fake snapshot. Used by the eval harness (issue 6). The assistant must never read this file.",
+  "payment-failure": { "root_cause_service": ["payment"], "runbooks": ["rb-payment-errors"], "must_mention": ["paymentFailure"] },
+  "payment-unreachable": { "root_cause_service": ["checkout", "payment"], "runbooks": ["rb-payment-unreachable"], "must_mention": ["paymentUnreachable"] },
+  "cart-failure": { "root_cause_service": ["cart", "valkey"], "runbooks": ["rb-cart-cache"], "must_mention": ["cartFailure"] },
+  "product-catalog-failure": { "root_cause_service": ["product-catalog"], "runbooks": ["rb-product-catalog"], "must_mention": ["OLJCESPC7Z"] },
+  "kafka-queue-problems": { "root_cause_service": ["kafka"], "runbooks": ["rb-kafka-lag"], "must_mention": ["kafkaQueueProblems"] },
+  "recommendation-memory-leak": { "root_cause_service": ["recommendation"], "runbooks": ["rb-memory-leak"], "must_mention": ["recommendationCacheFailure"] }
+}
