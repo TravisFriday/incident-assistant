@@ -3,7 +3,7 @@
 Guidance for coding agents working in this repo.
 
 ## Project
-On-call incident assistant: an alert goes in; the assistant searches runbooks, queries telemetry via tools, and returns a structured diagnosis. Read README.md and docs/roadmap.md first.
+Incident management + AI assistant: alert rules open incidents; the assistant searches runbooks, queries telemetry via tools, and returns a structured diagnosis. Read README.md and docs/roadmap.md first.
 
 ## Working agreement (the human owns this project)
 - The human is the engineer of record. Explain your plan before writing code, and wait for a go-ahead on anything bigger than one file.
